@@ -7,8 +7,8 @@ How do annual members and casual riders use Cyclistic bikes differently?
 **Tools:** Excel · SQL (MySQL) · Python (pandas, matplotlib) · Tableau Public
 
 **Links:**
-- Tableau dashboard: [add your Tableau Public link]
-- Python notebook (Google Colab): [add your Colab link]
+- Tableau dashboard: [https://public.tableau.com/app/profile/saha.lopa.mudra/viz/CyclisticCaseStudy_17959203324420/Dashboard1]
+- Python notebook (Google Colab): [https://colab.research.google.com/drive/1YU8OanRF2SlSgnjcWiO3QLBG3d4A9Uv9?authuser=5#scrollTo=7fc5e2a8]
 
 ---
 
